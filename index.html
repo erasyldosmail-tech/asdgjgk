@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+  </head>
+  <body class="min-h-screen p-0 m-0">
+    <div class="container mx-auto min-h-screen min-w-screen bg-white">
+      <div
+        class="text-4xl font-bold flex items-center justify-center bg-amber-950 h-[100px] text-amber-50"
+      >
+        Coffee Masters
+      </div>
+
+      <div class="grid grid-cols-2 grid-rows-5 gap-4 mt-4 h-[500px] m-10">
+        <div
+          class="bg-orange-100 p-4 rounded-lg col-start-1 row-start-1 col-end-2 row-end-6"
+        >
+          <div class="flex flex-col gap-4">
+            <h2 class="font-thin text-amber-950 text-2xl pt-4">ITEMS</h2>
+
+            <div
+              class="flex items-center justify-between mt-4 border-b-3 border-b-orange-200 p-3"
+            >
+              <div class="flex gap-13">
+                <h2 class="text-xl">1x</h2>
+                <div>
+                  <h2 class="text-xl font-bold">Cappuccino</h2>
+                  <span class="text-lg font-thin text-amber-950"
+                    >Light Foam</span
+                  >
+                </div>
+              </div>
+
+              <div>
+                <h2 class="text-xl font-bold">$6.00</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div
+              class="flex items-center justify-between mt-4 border-b-3 border-b-orange-200 p-3"
+            >
+              <div class="flex gap-13">
+                <h2 class="text-xl">1x</h2>
+                <div class="flex flex-col">
+                  <h2 class="text-xl font-bold">Cappuccino</h2>
+                  <span class="text-lg font-thin text-amber-950"
+                    >Almond Milk</span
+                  >
+                  <span class="text-lg font-thin text-amber-950"
+                    >Double Espresso Shot</span
+                  >
+                </div>
+              </div>
+
+              <div>
+                <h2 class="text-xl font-bold">$7.90</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div
+              class="flex items-center justify-between mt-4 border-b-3 border-b-orange-200 p-3"
+            >
+              <div class="flex gap-13">
+                <h2 class="text-xl">1x</h2>
+                <div class="flex flex-col">
+                  <h2 class="text-xl font-bold">Croissant</h2>
+                  <span class="text-lg font-thin text-amber-950">Butter</span>
+                </div>
+              </div>
+
+              <div>
+                <h2 class="text-xl font-bold">$5.37</h2>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="bg-orange-100 p-4 rounded-lg col-start-2 row-start-1 col-end-3 row-end-3"
+        >
+          <h2 class="font-thin text-amber-950 pb-3">NAME</h2>
+          <fieldset class="border border-amber-950 rounded-full px-6 pb-2 pt-3">
+            <legend class="text-amber-950 text-xs px-2 py-2">
+              Name for order
+            </legend>
+          </fieldset>
+        </div>
+
+        <div
+          class="bg-orange-100 p-4 rounded-lg col-start-2 row-start-3 col-end-3 row-end-6"
+        >
+          <h2 class="font-thin text-amber-950 p-3">PAYMENT</h2>
+          <fieldset class="border border-amber-950 rounded-full px-6 pb-2 pt-3">
+            <legend class="text-amber-950 text-xs px-2 py-2">
+              Card number
+            </legend>
+          </fieldset>
+          <fieldset
+            class="border border-amber-950 rounded-full px-6 pb-2 pt-3 w-[30%]"
+          >
+            <legend class="text-amber-950 text-xs px-2 py-2">CCV number</legend>
+          </fieldset>
+        </div>
+      </div>
+      <div class="flex items-center justify-between w-[500px] mx-auto mt-10">
+        <div class="flex flex-col gap-5">
+          <h4>Subtotal:</h4>
+          <h4>Tax:</h4>
+          <h4 class="font-bold">Total:</h4>
+        </div>
+        <div class="flex flex-col gap-5">
+          <h4>$19.27</h4>
+          <h4>$0.96</h4>
+          <h4 class="font-bold">$20.23</h4>
+        </div>
+      </div>
+      <div
+        class="flex items-center justify-center m-10 h-[40px] bg-orange-200 rounded-full"
+      >
+        <h4>Place order</h4>
+      </div>
+    </div>
+  </body>
+</html>
